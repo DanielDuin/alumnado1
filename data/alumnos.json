@@ -1,0 +1,491 @@
+[
+  {
+    "nro_alumno": 100041,
+    "apellido": "Cordoba",
+    "nombre": "Juana",
+    "dni": "41998833 ",
+    "fecha_nacimiento": "2000-05-05T00:00:00",
+    "sexo": "F",
+    "telefono": "11-8822-4466 ",
+    "estado": "ACT"
+  },
+  {
+    "nro_alumno": 100042,
+    "apellido": "Navarro",
+    "nombre": "Franco",
+    "dni": "39001144 ",
+    "fecha_nacimiento": "1997-02-02T00:00:00",
+    "sexo": "M",
+    "telefono": "11-1133-5577 ",
+    "estado": "ACT"
+  },
+  {
+    "nro_alumno": 100043,
+    "apellido": "Ibarra",
+    "nombre": "Clara",
+    "dni": "43224466 ",
+    "fecha_nacimiento": "2002-12-12T00:00:00",
+    "sexo": "F",
+    "telefono": "11-3355-7799 ",
+    "estado": "ACT"
+  },
+  {
+    "nro_alumno": 100044,
+    "apellido": "Vera",
+    "nombre": "Iker",
+    "dni": "36774411 ",
+    "fecha_nacimiento": "1993-04-14T00:00:00",
+    "sexo": "M",
+    "estado": "ACT"
+  },
+  {
+    "nro_alumno": 100045,
+    "apellido": "Cardozo",
+    "nombre": "Bianca",
+    "dni": "41551188 ",
+    "fecha_nacimiento": "2000-10-10T00:00:00",
+    "sexo": "F",
+    "telefono": "11-5577-9911 ",
+    "estado": "ACT"
+  },
+  {
+    "nro_alumno": 100046,
+    "apellido": "Aguirre",
+    "nombre": "Thiago",
+    "dni": "38440022 ",
+    "fecha_nacimiento": "2005-08-08T00:00:00",
+    "sexo": "M",
+    "telefono": "11-7799-1133 ",
+    "estado": "BAJ"
+  },
+  {
+    "nro_alumno": 100047,
+    "apellido": "Paz",
+    "nombre": "Emma",
+    "dni": "42881144 ",
+    "fecha_nacimiento": "2001-06-06T00:00:00",
+    "sexo": "F",
+    "telefono": "11-9911-3355 ",
+    "estado": "ACT"
+  },
+  {
+    "nro_alumno": 100048,
+    "apellido": "Mendez",
+    "nombre": "Bruno",
+    "dni": "35992255 ",
+    "fecha_nacimiento": "1992-04-04T00:00:00",
+    "sexo": "M",
+    "estado": "ACT"
+  },
+  {
+    "nro_alumno": 100049,
+    "apellido": "Duarte",
+    "nombre": "Maite",
+    "dni": "40113366 ",
+    "fecha_nacimiento": "1998-12-12T00:00:00",
+    "sexo": "F",
+    "telefono": "11-1144-6688 ",
+    "estado": "ACT"
+  },
+  {
+    "nro_alumno": 100050,
+    "apellido": "Sosa",
+    "nombre": "Joaquin",
+    "dni": "37446699 ",
+    "fecha_nacimiento": "1994-02-28T00:00:00",
+    "sexo": "M",
+    "telefono": "11-3366-9911 ",
+    "estado": "ACT"
+  },
+  {
+    "nro_alumno": 100021,
+    "apellido": "Blanco",
+    "nombre": "Agostina",
+    "dni": "40998811 ",
+    "fecha_nacimiento": "2004-02-15T00:00:00",
+    "sexo": "F",
+    "telefono": "11-7788-9900 ",
+    "estado": "ACT"
+  },
+  {
+    "nro_alumno": 100022,
+    "apellido": "Gimenez",
+    "nombre": "Mariano",
+    "dni": "36112255 ",
+    "fecha_nacimiento": "2005-06-25T00:00:00",
+    "sexo": "M",
+    "estado": "ACT"
+  },
+  {
+    "nro_alumno": 100023,
+    "apellido": "Rios",
+    "nombre": "Rocio",
+    "dni": "41445522 ",
+    "fecha_nacimiento": "2000-05-09T00:00:00",
+    "sexo": "F",
+    "telefono": "11-5544-3322 ",
+    "estado": "ACT"
+  },
+  {
+    "nro_alumno": 100024,
+    "apellido": "Mendoza",
+    "nombre": "Gabriel",
+    "dni": "39221144 ",
+    "fecha_nacimiento": "1997-11-20T00:00:00",
+    "sexo": "M",
+    "telefono": "11-6677-8899 ",
+    "estado": "ACT"
+  },
+  {
+    "nro_alumno": 100025,
+    "apellido": "Casas",
+    "nombre": "Jimena",
+    "dni": "42778844 ",
+    "fecha_nacimiento": "2004-01-14T00:00:00",
+    "sexo": "F",
+    "telefono": "11-8899-0011 ",
+    "estado": "ACT"
+  },
+  {
+    "nro_alumno": 100026,
+    "apellido": "Ortega",
+    "nombre": "Hugo",
+    "dni": "34112299 ",
+    "fecha_nacimiento": "1989-03-30T00:00:00",
+    "sexo": "M",
+    "estado": "BAJ"
+  },
+  {
+    "nro_alumno": 100027,
+    "apellido": "Soto",
+    "nombre": "Belen",
+    "dni": "43998855 ",
+    "fecha_nacimiento": "2002-08-07T00:00:00",
+    "sexo": "F",
+    "telefono": "11-1199-2288 ",
+    "estado": "ACT"
+  },
+  {
+    "nro_alumno": 100028,
+    "apellido": "Luna",
+    "nombre": "Pablo",
+    "dni": "37554411 ",
+    "fecha_nacimiento": "1994-11-05T00:00:00",
+    "sexo": "M",
+    "telefono": "11-2288-3377 ",
+    "estado": "ACT"
+  },
+  {
+    "nro_alumno": 100029,
+    "apellido": "Juarez",
+    "nombre": "Ludmila",
+    "dni": "40223388 ",
+    "fecha_nacimiento": "2005-10-10T00:00:00",
+    "sexo": "F",
+    "telefono": "11-4477-5566 ",
+    "estado": "ACT"
+  },
+  {
+    "nro_alumno": 100030,
+    "apellido": "Peralta",
+    "nombre": "Tomas",
+    "dni": "38991122 ",
+    "fecha_nacimiento": "1996-04-12T00:00:00",
+    "sexo": "M",
+    "telefono": "11-6633-2211 ",
+    "estado": "ACT"
+  },
+  {
+    "nro_alumno": 100031,
+    "apellido": "Caceres",
+    "nombre": "Delfina",
+    "dni": "41665544 ",
+    "fecha_nacimiento": "2004-09-14T00:00:00",
+    "sexo": "F",
+    "telefono": "11-9922-3344 ",
+    "estado": "ACT"
+  },
+  {
+    "nro_alumno": 100032,
+    "apellido": "Toledo",
+    "nombre": "Adrian",
+    "dni": "35778899 ",
+    "fecha_nacimiento": "1992-02-02T00:00:00",
+    "sexo": "M",
+    "estado": "ACT"
+  },
+  {
+    "nro_alumno": 100033,
+    "apellido": "Silva",
+    "nombre": "Sol",
+    "dni": "42110022 ",
+    "fecha_nacimiento": "2004-04-04T00:00:00",
+    "sexo": "F",
+    "telefono": "11-3311-2244 ",
+    "estado": "ACT"
+  },
+  {
+    "nro_alumno": 100034,
+    "apellido": "Farías",
+    "nombre": "Enzo",
+    "dni": "39554411 ",
+    "fecha_nacimiento": "1997-06-06T00:00:00",
+    "sexo": "M",
+    "telefono": "11-5577-8811 ",
+    "estado": "ACT"
+  },
+  {
+    "nro_alumno": 100035,
+    "apellido": "Quinteros",
+    "nombre": "Malena",
+    "dni": "43887711 ",
+    "fecha_nacimiento": "2002-09-09T00:00:00",
+    "sexo": "F",
+    "telefono": "11-8811-2233 ",
+    "estado": "ACT"
+  },
+  {
+    "nro_alumno": 100036,
+    "apellido": "Benitez",
+    "nombre": "Lucas",
+    "dni": "36443322 ",
+    "fecha_nacimiento": "2004-01-01T00:00:00",
+    "sexo": "M",
+    "estado": "BAJ"
+  },
+  {
+    "nro_alumno": 100037,
+    "apellido": "Miranda",
+    "nombre": "Abril",
+    "dni": "40887733 ",
+    "fecha_nacimiento": "1999-03-03T00:00:00",
+    "sexo": "F",
+    "telefono": "11-2244-6688 ",
+    "estado": "ACT"
+  },
+  {
+    "nro_alumno": 100038,
+    "apellido": "Molina",
+    "nombre": "Simon",
+    "dni": "38112266 ",
+    "fecha_nacimiento": "1995-11-11T00:00:00",
+    "sexo": "M",
+    "telefono": "11-4466-8822 ",
+    "estado": "ACT"
+  },
+  {
+    "nro_alumno": 100039,
+    "apellido": "Vega",
+    "nombre": "Lola",
+    "dni": "42551100 ",
+    "fecha_nacimiento": "2001-07-07T00:00:00",
+    "sexo": "F",
+    "telefono": "11-6688-2244 ",
+    "estado": "ACT"
+  },
+  {
+    "nro_alumno": 100040,
+    "apellido": "Russo",
+    "nombre": "Mateo",
+    "dni": "37229988 ",
+    "fecha_nacimiento": "2005-09-09T00:00:00",
+    "sexo": "M",
+    "estado": "ACT"
+  },
+  {
+    "nro_alumno": 100001,
+    "apellido": "Gonzalez",
+    "nombre": "Maria Laura",
+    "dni": "38445667 ",
+    "fecha_nacimiento": "1995-12-05T00:00:00",
+    "sexo": "F",
+    "telefono": "11-4567-8910 ",
+    "estado": "ACT"
+  },
+  {
+    "nro_alumno": 100002,
+    "apellido": "Rodriguez",
+    "nombre": "Juan Pablo",
+    "dni": "40123987 ",
+    "fecha_nacimiento": "1998-02-11T00:00:00",
+    "sexo": "M",
+    "telefono": "11-3221-5544 ",
+    "estado": "ACT"
+  },
+  {
+    "nro_alumno": 100003,
+    "apellido": "Martinez",
+    "nombre": "Ana Belen",
+    "dni": "42556778 ",
+    "fecha_nacimiento": "2001-02-28T00:00:00",
+    "sexo": "F",
+    "estado": "ACT"
+  },
+  {
+    "nro_alumno": 100004,
+    "apellido": "Lopez",
+    "nombre": "Carlos Javier",
+    "dni": "35667112 ",
+    "fecha_nacimiento": "1992-10-08T00:00:00",
+    "sexo": "M",
+    "telefono": "221-455-6677 ",
+    "estado": "ACT"
+  },
+  {
+    "nro_alumno": 100005,
+    "apellido": "Sanchez",
+    "nombre": "Elena",
+    "dni": "39887443 ",
+    "fecha_nacimiento": "2004-03-22T00:00:00",
+    "sexo": "F",
+    "telefono": "351-998-1122 ",
+    "estado": "BAJ"
+  },
+  {
+    "nro_alumno": 100006,
+    "apellido": "Perez",
+    "nombre": "Sergio",
+    "dni": "37889122 ",
+    "fecha_nacimiento": "1994-12-01T00:00:00",
+    "sexo": "M",
+    "telefono": "11-4433-2211 ",
+    "estado": "ACT"
+  },
+  {
+    "nro_alumno": 100007,
+    "apellido": "Gomez",
+    "nombre": "Lucia",
+    "dni": "41223344 ",
+    "fecha_nacimiento": "2005-06-30T00:00:00",
+    "sexo": "F",
+    "telefono": "11-5566-7788 ",
+    "estado": "ACT"
+  },
+  {
+    "nro_alumno": 100008,
+    "apellido": "Diaz",
+    "nombre": "Fernando",
+    "dni": "36554433 ",
+    "fecha_nacimiento": "1993-05-12T00:00:00",
+    "sexo": "M",
+    "telefono": "261-445-0099 ",
+    "estado": "ACT"
+  },
+  {
+    "nro_alumno": 100009,
+    "apellido": "Alvarez",
+    "nombre": "Micaela",
+    "dni": "43112233 ",
+    "fecha_nacimiento": "2002-04-18T00:00:00",
+    "sexo": "F",
+    "telefono": "11-2233-4455 ",
+    "estado": "ACT"
+  },
+  {
+    "nro_alumno": 100010,
+    "apellido": "Torres",
+    "nombre": "Raul",
+    "dni": "34887766 ",
+    "fecha_nacimiento": "2003-09-25T00:00:00",
+    "sexo": "M",
+    "estado": "BAJ"
+  },
+  {
+    "nro_alumno": 100011,
+    "apellido": "Ramirez",
+    "nombre": "Sofia",
+    "dni": "42998877 ",
+    "fecha_nacimiento": "2001-11-11T00:00:00",
+    "sexo": "F",
+    "telefono": "11-9988-7766 ",
+    "estado": "ACT"
+  },
+  {
+    "nro_alumno": 100012,
+    "apellido": "Ruiz",
+    "nombre": "Diego",
+    "dni": "38223344 ",
+    "fecha_nacimiento": "1996-02-14T00:00:00",
+    "sexo": "M",
+    "telefono": "11-1122-3344 ",
+    "estado": "ACT"
+  },
+  {
+    "nro_alumno": 100013,
+    "apellido": "Vazquez",
+    "nombre": "Camila",
+    "dni": "40556677 ",
+    "fecha_nacimiento": "2004-07-20T00:00:00",
+    "sexo": "F",
+    "estado": "ACT"
+  },
+  {
+    "nro_alumno": 100014,
+    "apellido": "Castro",
+    "nombre": "Marcos",
+    "dni": "37112233 ",
+    "fecha_nacimiento": "1994-05-10T00:00:00",
+    "sexo": "M",
+    "telefono": "341-556-7788 ",
+    "estado": "ACT"
+  },
+  {
+    "nro_alumno": 100015,
+    "apellido": "Morales",
+    "nombre": "Florencia",
+    "dni": "39445566 ",
+    "fecha_nacimiento": "2004-01-30T00:00:00",
+    "sexo": "F",
+    "telefono": "11-6655-4433 ",
+    "estado": "ACT"
+  },
+  {
+    "nro_alumno": 100016,
+    "apellido": "Herrera",
+    "nombre": "Nicolas",
+    "dni": "41887766 ",
+    "fecha_nacimiento": "2000-12-03T00:00:00",
+    "sexo": "M",
+    "telefono": "11-4455-6677 ",
+    "estado": "ACT"
+  },
+  {
+    "nro_alumno": 100017,
+    "apellido": "Medina",
+    "nombre": "Valentina",
+    "dni": "42334455 ",
+    "fecha_nacimiento": "2001-05-22T00:00:00",
+    "sexo": "F",
+    "estado": "ACT"
+  },
+  {
+    "nro_alumno": 100018,
+    "apellido": "Flores",
+    "nombre": "Jorge",
+    "dni": "35223344 ",
+    "fecha_nacimiento": "1991-08-14T00:00:00",
+    "sexo": "M",
+    "telefono": "223-445-5667 ",
+    "estado": "BAJ"
+  },
+  {
+    "nro_alumno": 100019,
+    "apellido": "Garcia",
+    "nombre": "Paula",
+    "dni": "43556677 ",
+    "fecha_nacimiento": "2002-01-12T00:00:00",
+    "sexo": "F",
+    "telefono": "11-3344-5566 ",
+    "estado": "ACT"
+  },
+  {
+    "nro_alumno": 100020,
+    "apellido": "Acosta",
+    "nombre": "Cristian",
+    "dni": "38667788 ",
+    "fecha_nacimiento": "1996-10-04T00:00:00",
+    "sexo": "M",
+    "telefono": "11-2211-3344 ",
+    "estado": "ACT"
+  }
+]

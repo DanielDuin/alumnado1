@@ -1,0 +1,5 @@
+### Listar alumnos
+GET http://localhost:3000/alumnos
+
+### Obtener alumno por id
+GET http://localhost:3000/alumno/100041
